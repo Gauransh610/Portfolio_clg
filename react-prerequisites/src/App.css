@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: #1c2740;
+  background: #f5f7fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: radial-gradient(circle at 8% 0%, #e9edff 0, transparent 360px), #f5f7fc;
+}
+button, input, select { font: inherit; }
+.app { width: min(1080px, calc(100% - 40px)); margin: 0 auto; padding: 54px 0 26px; }
+.header { display: flex; align-items: center; gap: 17px; margin-bottom: 34px; }
+.logo {
+  width: 56px; height: 56px; flex: 0 0 56px; display: grid; place-items: center;
+  border-radius: 17px; color: white; font: 800 27px Manrope, sans-serif;
+  background: linear-gradient(135deg, #526dff, #8065e8); box-shadow: 0 9px 22px #536dff35;
+}
+.overline { margin: 0 0 6px; color: #8490a5; font-size: 10px; font-weight: 700; letter-spacing: 1.7px; }
+h1, h2, h3 { font-family: Manrope, 'DM Sans', sans-serif; letter-spacing: -.4px; }
+h1 { margin: 0 0 5px; font-size: clamp(24px, 4vw, 32px); }
+.intro { margin: 0; color: #7d879a; font-size: 14px; }
+.layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 23px; align-items: start; }
+.panel {
+  padding: 25px; border: 1px solid #e8edf5; border-radius: 19px;
+  background: #fff; box-shadow: 0 12px 34px #2434540c;
+}
+.section-title { display: flex; justify-content: space-between; align-items: center; margin-bottom: 23px; }
+.section-title h2 { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 20px; }
+.plus-icon {
+  width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px;
+  color: #596df2; background: #eff1ff; font-size: 24px;
+}
+form { display: flex; flex-direction: column; }
+label { margin: 0 0 7px; color: #3c475d; font-size: 13px; font-weight: 700; }
+input, select {
+  width: 100%; height: 46px; margin-bottom: 17px; padding: 0 13px;
+  border: 1px solid #e0e6f0; border-radius: 10px; outline: none;
+  color: #202b42; background: #fbfcfe;
+}
+input::placeholder { color: #a1aaba; }
+input:focus, select:focus { border-color: #7282ff; box-shadow: 0 0 0 3px #7282ff1c; }
+.add-button {
+  height: 47px; margin-top: 3px; border: 0; border-radius: 11px;
+  color: white; background: linear-gradient(100deg, #536dfe, #7765eb);
+  box-shadow: 0 8px 18px #536dff30; cursor: pointer; font-weight: 700;
+}
+.add-button:hover { filter: brightness(1.04); }
+.hint { margin: 14px 0 0; color: #929bad; font-size: 11px; line-height: 1.6; }
+.count {
+  display: inline-grid; place-items: center; min-width: 27px; height: 27px; padding: 0 7px;
+  border-radius: 9px; color: #596cf0; background: #eef0ff;
+  font: 700 12px 'DM Sans', sans-serif;
+}
+.student-list { display: grid; gap: 12px; }
+.student-card {
+  display: flex; align-items: center; gap: 13px; min-width: 0; padding: 14px;
+  border: 1px solid #edf0f6; border-radius: 14px; background: #fff;
+}
+.avatar {
+  width: 43px; height: 43px; flex: 0 0 43px; display: grid; place-items: center;
+  border-radius: 13px; color: #5b6ff5; background: #eef0ff;
+  font: 800 13px Manrope, sans-serif;
+}
+.student-details { flex: 1; min-width: 0; }
+.student-details h3 { margin: 0 0 5px; font-size: 14px; }
+.student-details p { margin: 0; color: #8791a3; font-size: 11px; }
+.separator { margin: 0 7px; color: #c4cad5; }
+.course-pill { padding: 6px 9px; border-radius: 8px; color: #5266dc; background: #eef0ff; font-size: 10px; font-weight: 700; }
+.course-pill.react { color: #087f9c; background: #e7f8fb; }
+.course-pill.python { color: #9b6a18; background: #fff5df; }
+.empty { padding: 42px 10px; text-align: center; color: #8791a3; }
+.empty-icon { font-size: 30px; margin-bottom: 9px; }
+.empty h3 { margin: 0 0 5px; color: #354158; font-size: 15px; }
+.empty p { margin: 0; font-size: 12px; }
+footer { padding-top: 26px; color: #a0a9b8; text-align: center; font-size: 11px; }
+@media (max-width: 760px) {
+  .app { width: min(100% - 28px, 540px); padding-top: 32px; }
+  .layout { grid-template-columns: 1fr; }
+  .panel { padding: 21px; }
+  .logo { width: 48px; height: 48px; flex-basis: 48px; }
+}
+@media (max-width: 390px) { .course-pill { display: none; } }
