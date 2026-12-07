@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fafafa;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  width: 100%;
+  padding: 32px 20px;
+}
+
+.panel {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 20px 16px 18px;
+  border: 1px solid #dedede;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  margin: 0 0 22px;
+  font-size: 27px;
+  line-height: 1.25;
+}
+
+.subtitle {
+  margin: 0 0 18px;
+  color: #888;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  border: 0;
+  border-radius: 18px;
+  padding: 6px 13px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  opacity: 0.85;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.fetch {
+  color: #0785ed;
+  background: #dceeff;
+}
+
+.add {
+  color: #159447;
+  background: #d9f3e2;
+}
+
+.update {
+  color: #a84e20;
+  background: #fce5d9;
+}
+
+.delete {
+  color: #e63f3f;
+  background: #ffe0e0;
+}
+
+.message {
+  margin: 0 10px 28px;
+  font-weight: 600;
+}
+
+.message.success {
+  color: #168044;
+}
+
+.message.error {
+  color: #d32f2f;
+}
+
+h2 {
+  margin: 0 0 26px;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.product-list {
+  width: 100%;
+}
+
+.product {
+  border-top: 1px solid #e4e4e4;
+  padding: 18px 0 20px;
+}
+
+.product p {
+  margin: 12px 0 25px;
+  font-size: 17px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.product p:last-child {
+  margin-bottom: 8px;
+}
+
+.empty {
+  border-top: 1px solid #e4e4e4;
+  padding: 20px 0;
+  color: #777;
+}
+
+.note {
+  margin: 22px 0 0;
+  color: #888;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 16px 10px;
+  }
+
+  .panel {
+    padding: 18px 13px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .btn {
+    font-size: 14px;
+  }
+
+  .product p {
+    font-size: 15px;
+  }
+}
